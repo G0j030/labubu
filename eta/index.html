@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart ETA Predictor 🤖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🤖 Smart ETA Predictor</h1>
+    <div class="status" id="initialETA">Calculating arrival...</div>
+    <div class="analysis" id="analysisText"></div>
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <div class="eta" id="finalETA"></div>
+    <button onclick="calculateETA()">🔄 Recalculate ETA</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

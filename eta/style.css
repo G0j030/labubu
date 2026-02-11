@@ -1,0 +1,84 @@
+/* ===== General ===== */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* ===== Container ===== */
+.container {
+    background: white;
+    padding: 35px 30px;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    width: 400px;
+    text-align: center;
+}
+
+h1 {
+    color: #1f4037;
+    margin-bottom: 15px;
+}
+
+/* ===== Status ===== */
+.status {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 12px 0;
+    color: #555;
+}
+
+/* ===== Analysis ===== */
+.analysis {
+    font-size: 15px;
+    color: #333;
+    margin: 15px 0;
+    min-height: 80px;
+    line-height: 1.5;
+}
+
+/* ===== Final ETA ===== */
+.eta {
+    font-size: 22px;
+    font-weight: bold;
+    color: #e63946;
+    margin-top: 15px;
+}
+
+/* ===== Button ===== */
+button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #1f4037;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #163028;
+}
+
+/* ===== Progress Bar ===== */
+.progress-container {
+    width: 100%;
+    background: #eee;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 15px;
+    height: 12px;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: #1f4037;
+    transition: width 2s ease;
+}
